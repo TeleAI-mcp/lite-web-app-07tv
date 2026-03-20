@@ -1,2 +1,3 @@
-# lite-web-app-07tv
-Automated issue comment bot repository
+# Lite Web App 07Tv
+
+Automated issue comment bot repository.
